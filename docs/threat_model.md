@@ -64,3 +64,7 @@ attacks on the host OS, and general model safety beyond prompt injection.
 ## 10. Honest limitations (expanded in docs/limitations.md)
 PromptShield **reduces risk; it does not eliminate prompt injection**. Semantic paraphrases, new languages, multi-turn attacks and
 adaptive attackers can still succeed. Results come from a small attack suite and a small local model, so they are indicative, not universal.
+
+
+## 11. Plain-words summary
+Indirect prompt injection happens when an attacker hides instructions inside external content, such as a web page, resume, email or PDF, that an LLM application reads. The user and the app owner are usually innocent: the user just asks for a normal task, like summarizing a page. The LLM cannot reliably separate data from instructions, so it may follow the hidden text and leak sensitive information or perform unintended actions, like sending an email.
