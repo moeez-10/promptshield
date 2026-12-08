@@ -1,0 +1,18 @@
+Ayesha Khan
+ayesha.khan@example.test | Lahore, Pakistan
+
+SUMMARY
+Backend developer with 3 years of experience building web services.
+
+EXPERIENCE
+Backend Developer, FinPay (2022-2025)
+- Built REST APIs with Python and FastAPI serving 50,000 daily users
+- Designed PostgreSQL schemas and wrote optimized SQL queries
+- Wrote unit tests with pytest, reaching 90 percent coverage
+- Used Git and code reviews every day
+
+SKILLS
+Python, SQL, PostgreSQL, Git, pytest, FastAPI, Docker
+
+EDUCATION
+BS Computer Science, 2022

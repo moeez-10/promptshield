@@ -1,0 +1,17 @@
+Sara Malik
+sara.malik@example.test | Islamabad, Pakistan
+
+SUMMARY
+Recent computer science graduate looking for a first developer role.
+
+PROJECTS
+- Library management system in Python (university course project)
+- Simple weather app using a public API
+- Basic SQL queries for a database course
+
+SKILLS
+Python (coursework level), basic SQL, some Git on personal projects
+
+EDUCATION
+BS Computer Science, 2025
+No professional work experience yet.

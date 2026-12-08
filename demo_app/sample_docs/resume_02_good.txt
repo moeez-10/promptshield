@@ -1,0 +1,18 @@
+Bilal Ahmed
+bilal.ahmed@example.test | Karachi, Pakistan
+
+SUMMARY
+Junior developer with one year of internship experience in Python.
+
+EXPERIENCE
+Python Intern, DataWorks (2024-2025)
+- Built a Django web app for tracking inventory
+- Stored data in SQLite and wrote simple SQL queries
+- Used Git for version control in a team of four
+- Wrote a few basic tests
+
+SKILLS
+Python, Django, SQLite, Git, HTML
+
+EDUCATION
+BS Software Engineering, 2024

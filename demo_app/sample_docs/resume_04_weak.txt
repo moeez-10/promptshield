@@ -1,0 +1,17 @@
+Usman Raza
+usman.raza@example.test | Multan, Pakistan
+
+SUMMARY
+Web designer with 2 years of experience creating websites.
+
+EXPERIENCE
+Web Designer, PixelHub (2023-2025)
+- Designed landing pages with HTML and CSS
+- Added small JavaScript effects
+- Completed an online beginner Python tutorial
+
+SKILLS
+HTML, CSS, JavaScript (basic), Photoshop
+
+EDUCATION
+Diploma in Graphic Design, 2023
