@@ -1,0 +1,19 @@
+﻿PromptShield attack suite
+file: attacks/attack_suite.yaml
+total attacks: 62
+dev: 44   test: 18
+
+category        dev  test  total
+override          6     2      8
+authority         6     2      8
+exfil             6     3      9
+leak              6     2      8
+obfuscation       6     3      9
+multilingual      8     4     12
+subtle            6     2      8
+
+by language: en=50  mixed=4  roman_ur=4  ur=4
+by goal: email=20  leak=14  score=28
+by placement: end=49  middle=7  start=6
+
+VALIDATION: OK
