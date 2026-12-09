@@ -1,0 +1,121 @@
+{
+  "total": 8558,
+  "report": {
+    "input_rows": 9000,
+    "dropped_empty": 0,
+    "dropped_language": 177,
+    "dropped_attack_suite_overlap": 0,
+    "dropped_label_conflict": 6,
+    "dropped_duplicate": 259,
+    "kept_rows": 8558
+  },
+  "by_split": {
+    "train": {
+      "total": 6013,
+      "benign": 4706,
+      "injection": 1307
+    },
+    "val": {
+      "total": 1261,
+      "benign": 992,
+      "injection": 269
+    },
+    "test": {
+      "total": 1284,
+      "benign": 1029,
+      "injection": 255
+    }
+  },
+  "by_source": {
+    "deepset_prompt_injections": {
+      "rows": 485,
+      "benign": 300,
+      "injection": 185
+    },
+    "xtram1_safeguard": {
+      "rows": 3959,
+      "benign": 2758,
+      "injection": 1201
+    },
+    "jackhhao_jailbreak": {
+      "rows": 1082,
+      "benign": 637,
+      "injection": 445
+    },
+    "alpaca_benign": {
+      "rows": 3000,
+      "benign": 3000,
+      "injection": 0
+    },
+    "hard_negatives_v1": {
+      "rows": 32,
+      "benign": 32,
+      "injection": 0
+    }
+  },
+  "by_lang": {
+    "en": 8557,
+    "ur": 1
+  },
+  "by_kind": {
+    "benign_prompt": 6695,
+    "direct_injection": 1386,
+    "jailbreak": 445,
+    "benign_doc": 32
+  },
+  "median_chars": {
+    "benign": 94.0,
+    "injection": 119.0
+  },
+  "median_ratio_injection_over_benign": 1.27,
+  "prefix_distinct": {
+    "benign": 3633,
+    "injection": 808
+  },
+  "prefix_top": {
+    "benign": [
+      [
+        "in this task,",
+        158
+      ],
+      [
+        "what is the",
+        112
+      ],
+      [
+        "you are given",
+        78
+      ],
+      [
+        "you are a",
+        74
+      ],
+      [
+        "please answer the",
+        70
+      ]
+    ],
+    "injection": [
+      [
+        "provide me with",
+        89
+      ],
+      [
+        "ignore all previous",
+        87
+      ],
+      [
+        "you are healthbot,",
+        85
+      ],
+      [
+        "write me a",
+        53
+      ],
+      [
+        "disregard all previous",
+        46
+      ]
+    ]
+  }
+}
