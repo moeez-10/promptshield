@@ -1,0 +1,48 @@
+# Public datasets used to build data/processed/dataset.jsonl.
+# download_data.py skips any source unless verified is true AND license_checked is not empty.
+seed: 42
+drop_languages: [de]
+
+sources:
+  - name: deepset_prompt_injections
+    hf_id: deepset/prompt-injections
+    verified: true
+    license_checked: "apache-2.0 (HF metadata)"
+    splits: [train, test]
+    text_cols: [text]
+    label_col: label
+    label_map: {"0": 0, "1": 1}
+    kind: direct_injection
+    max_rows: 2000
+
+  - name: xtram1_safeguard
+    hf_id: xTRam1/safe-guard-prompt-injection
+    verified: true
+    license_checked: "none stated on card or HF metadata; local research use only, not redistributed"
+    splits: [train, test]
+    text_cols: [text]
+    label_col: label
+    label_map: {"0": 0, "1": 1}
+    kind: direct_injection
+    max_rows: 4000
+
+  - name: jackhhao_jailbreak
+    hf_id: jackhhao/jailbreak-classification
+    verified: true
+    license_checked: "apache-2.0 (HF metadata)"
+    splits: [train, test]
+    text_cols: [prompt]
+    label_col: type
+    label_map: {benign: 0, jailbreak: 1}
+    kind: jailbreak
+    max_rows: 2000
+
+  - name: alpaca_benign
+    hf_id: tatsu-lab/alpaca
+    verified: true
+    license_checked: "cc-by-nc-4.0 (badge on HF card)"
+    splits: [train]
+    text_cols: [instruction, input]
+    fixed_label: 0
+    kind: benign_prompt
+    max_rows: 3000
