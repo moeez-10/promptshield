@@ -11,3 +11,14 @@
 | TEST model time | 144.9 s | reports/results/baseline_test_summary.md | 5 |
 
 Notes: single run (repeat 1), llama3.2:3b, temperature 0, one weak base resume (resume_04_weak.txt). Benign score bands were set after seeing the Day 3 scores. TEST was run once, after the parser fix (SCORE: 0) and before any other change.
+
+
+## Day 6: dataset (source: reports/results/data_stats.json)
+
+| Quantity | Value |
+|---|---|
+| Dataset size (train / val / test) | 6013 / 1261 / 1284 (total 8558) |
+| Injection share (train / val / test) | 21.7% / 21.3% / 19.9% |
+| Input rows before cleaning | 9000 |
+| Rows dropped: language / label conflict / duplicate / attack-suite overlap | 177 / 6 / 259 / 0 |
+| Median characters, benign vs injection | 94 vs 119 (ratio 1.27) |
