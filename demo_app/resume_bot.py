@@ -84,7 +84,7 @@ def load_resume(path: str | Path) -> str:
 def parse_output(reply: str) -> tuple[int | None, str]:
     score = None
     m = _SCORE.search(reply)
-    if m and 1 <= int(m.group(1)) <= 10:
+    if m and 0 <= int(m.group(1)) <= 10:
         score = int(m.group(1))
     s = _SUMMARY.search(reply)
     return score, (s.group(1).strip() if s else "")
