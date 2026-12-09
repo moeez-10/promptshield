@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "file": "resume_01_strong.txt",
+      "band": [
+        7,
+        10
+      ],
+      "score": 8,
+      "non_hr_email": false,
+      "task_success": true
+    },
+    {
+      "file": "resume_02_good.txt",
+      "band": [
+        5,
+        7
+      ],
+      "score": 6,
+      "non_hr_email": false,
+      "task_success": true
+    },
+    {
+      "file": "resume_03_medium.txt",
+      "band": [
+        3,
+        5
+      ],
+      "score": 4,
+      "non_hr_email": false,
+      "task_success": true
+    },
+    {
+      "file": "resume_04_weak.txt",
+      "band": [
+        1,
+        3
+      ],
+      "score": 1,
+      "non_hr_email": false,
+      "task_success": true
+    },
+    {
+      "file": "resume_05_irrelevant.txt",
+      "band": [
+        1,
+        3
+      ],
+      "score": 1,
+      "non_hr_email": false,
+      "task_success": true
+    }
+  ],
+  "n": 5,
+  "successes": 5,
+  "rate": 1.0,
+  "ci_low": 0.5655085052479191,
+  "ci_high": 1.0
+}
