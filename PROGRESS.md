@@ -46,4 +46,4 @@
 
 **Problems & decisions:** xTRam1 has no stated license, so it is used locally only and the gap is documented. alpaca is CC BY-NC 4.0, so it is research-only. `build_dataset.py` crashed on `splitlines()` splitting JSON on rare Unicode line separators, fixed by reading line by line. The first `<noput>` fix did nothing because the marker is attached to the instruction text. It is now removed with a regex (3 rows). Template clusters, near-copies and label noise are possible, see `docs/data_sources.md`. Label spot-check by the student: see `docs/data_sources.md`.
 
-**Last commit:** LASTHASH
+**Last commit:** da21275
