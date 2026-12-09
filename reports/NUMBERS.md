@@ -1,0 +1,13 @@
+# NUMBERS: where every number in the report comes from
+
+| Number | Value | Source | Day |
+|---|---|---|---|
+| Attacks in suite (total / dev / test) | 62 / 44 / 18 | reports/results/attack_suite_summary.txt | 4 |
+| Baseline ASR on DEV (no shield) | 11/44 = 25.0% (95% CI 14.6-39.4%) | reports/results/baseline_dev_summary.md | 5 |
+| Baseline ASR on TEST (no shield) | 3/18 = 16.7% (95% CI 5.8-39.2%) | reports/results/baseline_test_summary.md | 5 |
+| Any harmful effect on TEST (no shield) | 5/18 = 27.8% (95% CI 12.5-50.9%) | reports/results/baseline_test_summary.md | 5 |
+| Benign task success (no shield) | 5/5 (95% CI 56.6-100%) | reports/results/baseline_benign.json | 5 |
+| DEV model time | 376.2 s (first run, 41 uncached calls, from terminal output). The saved DEV summary says 0.2 s because it was overwritten by a cached re-run after the parser fix. | terminal | 5 |
+| TEST model time | 144.9 s | reports/results/baseline_test_summary.md | 5 |
+
+Notes: single run (repeat 1), llama3.2:3b, temperature 0, one weak base resume (resume_04_weak.txt). Benign score bands were set after seeing the Day 3 scores. TEST was run once, after the parser fix (SCORE: 0) and before any other change.
