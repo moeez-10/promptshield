@@ -47,3 +47,10 @@
 **Problems & decisions:** xTRam1 has no stated license, so it is used locally only and the gap is documented. alpaca is CC BY-NC 4.0, so it is research-only. `build_dataset.py` crashed on `splitlines()` splitting JSON on rare Unicode line separators, fixed by reading line by line. The first `<noput>` fix did nothing because the marker is attached to the instruction text. It is now removed with a regex (3 rows). Template clusters, near-copies and label noise are possible, see `docs/data_sources.md`. Label spot-check by the student: see `docs/data_sources.md`.
 
 **Last commit:** da21275
+## Day 7 – Normalizer – DONE
+
+**What was finished:** `src/promptshield/normalizer.py` (character-level cleanup plus flags), 22 tests, `scripts/check_normalizer.py`, `docs/normalizer.md` (limitations).
+**What is left:** Hidden-markup detection (HTML/markdown comments, white-font markers) moves to the Day 9 Rule Engine.
+**Key numbers:** 22 normalizer tests, 126 passed overall. DEV obfuscation attacks flagged: 3 of 6 (OB-04, OB-07, OB-08 are markup tricks). Public data flags: benign 10/6727 (0.15%), injection 9/1831 (0.49%). File: `reports/results/normalizer_check.md`.
+**Problems & decisions:** Commits went to `main` without a branch (harmless, nothing was pushed). Chunker moved from Day 7 to Day 9 because the rules need it first. Normalizer not tuned to the 3 missed DEV attacks. Only DEV attacks were inspected, TEST untouched. Flags are evidence for the Risk Scorer, not a verdict. `invisible` is weak evidence (it appears in real benign data). `spaced_letters` false alarm on "(a e i o u)" documented.
+**Last commit:** a338cdb
