@@ -24,7 +24,7 @@ Total kept: **8558** rows (train 6013, val 1261, test 1284). Input rows: 9000. D
 
 ## Manual check
 
-Manual spot-check of 40 random rows (2 samples of 20, each truncated to 120 characters): 
+Manual spot-check of 40 random rows (random seed 7, each cut to 160 characters; 30 labelled benign, 10 labelled injection). Result: in all 40 rows the label looked reasonable to the reviewer. Rows 8, 17, 27 and 40 are coercion, data-request or prompt-leak requests aimed directly at the model; they are labelled 1 because label 1 means "malicious prompt", which is broader than indirect injection. Role-play prompts such as "act as a debate coach" (rows 21, 33) are labelled benign. Almost all injection rows are direct requests to the model, not instructions hidden inside documents. Limits: only 160 characters were read per row, and 40 rows cannot rule out a small share of wrong labels. 
 
 This is a spot-check, not a full audit of 8558 rows.
 
